@@ -817,7 +817,7 @@
  "eC.K": {
   "module": "src/plan/plan.js",
   "nom": "recalculerPlan",
-  "role": "Enregistre le plan puis lance recalculer() [At.recalc]"
+  "role": "Enregistre le plan, redessine l'onglet (rendre) puis lance recalculer() [At.recalc]"
  },
  "eC.r": {
   "module": "src/plan/plan.js",
