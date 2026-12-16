@@ -1,0 +1,19 @@
+{
+  "name": "simulateur-largage",
+  "private": true,
+  "version": "10.0.0",
+  "type": "module",
+  "description": "Simulateur pédagogique de largage de parachutistes (A400M, C-130, C-160)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

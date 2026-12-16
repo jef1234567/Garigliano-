@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Simulateur de largage</title>
+</head>
+<body>
+<div id="app">
+<header><h1>Simulateur de largage</h1><p>Outil pédagogique : ne sert pas à préparer un largage réel</p><div class="r"><div class="sg" id="phase" style="margin:0"><button id="bprep" aria-pressed="true">1. Préparer</button><button id="bjeu" aria-pressed="false">2. Jouer le plan</button></div></div></header>
+<aside id="g" aria-label="Réglages"></aside>
+<section id="pp" aria-label="Planification" hidden></section>
+<main id="v"><div id="cam"></div><div id="hud"><b id="h1"></b><span id="h2"></span></div><canvas id="ros" width="184" height="184" style="width:92px;height:92px"></canvas><div id="msg"></div></main>
+<div id="b"><div class="tl"><button class="bt" id="play" aria-label="Lecture ou pause" style="min-width:84px">Pause</button><div class="w"><input type="range" id="tl" min="0" max="1000" step="1" aria-label="Temps"><div id="mk"></div></div><select id="vit" style="width:auto" aria-label="Vitesse de lecture"><option value="0">Auto</option><option value="1">×1</option><option value="4">×4</option><option value="20">×20</option><option value="60">×60</option></select></div></div>
+<aside id="d" aria-label="Bilan"></aside>
+<nav id="tabs"><button data-t="v" aria-pressed="true">Vue 3D</button><button data-t="g" aria-pressed="false">Réglages</button><button data-t="d" aria-pressed="false">Bilan</button><button data-t="p" id="tp" aria-pressed="false" hidden>Plan</button></nav>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
