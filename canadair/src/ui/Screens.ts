@@ -38,7 +38,7 @@ export function titleScreen(root: HTMLElement, actions: TitleActions): void {
     <div class="screen dim">
       <div class="corner left">${canFullscreen() ? `<button class="btn icon secondary" data-act="fs" aria-label="Plein écran">${ICONS.fullscreen}</button>` : ''}</div>
       <div class="corner right"><button class="btn icon secondary" data-act="sound" aria-label="Son">${sfx.isMuted ? ICONS.soundOff : ICONS.soundOn}</button></div>
-      <div class="logo"><div class="small">Sécurité civile</div><div class="big">Pilote de Canadair</div><div class="stripe"></div></div>
+      <div class="logo"><div class="small">Bombardier d'eau</div><div class="big">Pilote de Canadair</div><div class="stripe"></div></div>
       <div class="title-actions"><button class="btn play" data-act="play">${ICONS.play.replace('<svg', '<svg style="width:0.9em;height:0.9em;vertical-align:-0.1em"')} Jouer</button></div>
       <div class="credits">Écope sur le lac, largue l'eau sur le feu, protège les villages. Si tu vois un vrai feu, préviens un adulte : 18 ou 112.</div>
     </div>`;
