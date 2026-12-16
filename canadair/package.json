@@ -1,0 +1,30 @@
+{
+  "name": "pilote-de-canadair",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Pilote de Canadair : jeu mobile 3D (PWA) pour piloter un bombardier d'eau et éteindre des feux de forêt",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "build:single": "tsc && vite build --mode single",
+    "preview": "vite preview",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "5.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.20.8",
+    "@types/three": "0.187.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.4",
+    "vite-plugin-singlefile": "2.3.4",
+    "vitest": "5.1.2"
+  }
+}

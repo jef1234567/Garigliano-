@@ -1,0 +1,62 @@
+{
+  "id": "foret-1",
+  "name": "La forêt",
+  "theme": "foret",
+  "briefing": "Trois foyers dans la pinède. Protège le village au bord de la route !",
+  "length": 4700,
+  "groundY": 620,
+  "lake": {
+    "start": 0,
+    "end": 1600
+  },
+  "trees": [
+    {
+      "start": 1600,
+      "end": 2000,
+      "height": 110
+    },
+    {
+      "start": 2400,
+      "end": 2700,
+      "height": 90
+    }
+  ],
+  "fireZone": {
+    "start": 3100,
+    "end": 4380
+  },
+  "fire": {
+    "cells": "ttttttggtttttghgrrtttttthgttttttgtttttgg",
+    "ignite": [
+      1,
+      2,
+      3,
+      4,
+      18,
+      19,
+      20,
+      21,
+      33,
+      34,
+      35,
+      36
+    ],
+    "igniteIntensity": 2,
+    "seed": 42
+  },
+  "wind": {
+    "base": 0.5,
+    "variation": 0.3,
+    "periodS": 20
+  },
+  "firefighters": [
+    {
+      "cell": 15
+    },
+    {
+      "cell": 26
+    }
+  ],
+  "targetSorties": 3,
+  "maxHousesLost": 1
+}

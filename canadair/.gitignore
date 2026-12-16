@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-single/
+test-results/
+playwright-report/
+# Modèle 3D du Canadair : licence d'origine inconnue, il n'est pas publié dans ce dépôt public.
+# Le jeu utilise un avion de remplacement si le fichier est absent.
+public/assets/models/*.glb
