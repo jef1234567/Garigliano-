@@ -81,5 +81,5 @@ header .sg button{padding:6px 12px;white-space:nowrap}
 .mp{display:grid;grid-template-columns:minmax(0,1fr) 62px 96px 50px 36px 30px;gap:4px;align-items:center;font-size:12.5px;margin:6px 0}
 .mp.cbl{grid-template-columns:38px minmax(0,1fr) 92px 62px}
 .mp .tx{margin:0;padding:5px;font-size:12.5px;min-width:0;width:100%}.mp b{font-weight:400;color:var(--s)}.mp .bt{min-height:30px;padding:2px 6px}
-
-body{font:11pt/1.35 "Segoe UI",Arial,sans-serif;max-width:190mm;margin:10mm auto;color:#111}h1{font-size:17pt;margin:0}h2{font-size:12pt;margin:5mm 0 1mm}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:1mm 2mm;text-align:left;font-size:10pt}.s{break-before:page}@page{size:A4;margin:12mm}
+/* Indicateur « Calcul en cours » (volet interface) */
+#calc{align-self:center;margin:0;white-space:nowrap}#calc[hidden]{display:none}

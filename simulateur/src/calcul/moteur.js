@@ -37,6 +37,8 @@ export function calculer(entree) {
   const { params, graine, zone = null, plan = null, tirages = 24 } = entree;
   const P = plan ? appliquerAvant(params, plan) : { ...params };
   const T = interfaceTerrain(P, zone);
+  // Altitude de référence posée avant le bilan, comme Xt (BA.alt = JB.ref).
+  P.alt = T.ref;
   const sol = T.z ? T.ter : null;
   // Unités engagées, dans l'ordre du plan [U].
   const unites = plan ? plan.ordre.filter((u) => plan.L.some((p) => p.u == u)) : [];
