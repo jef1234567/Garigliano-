@@ -157,8 +157,8 @@ export const tuning = {
     cameraFov: 38,
     cameraLead: 0.18,
     cameraFollowLerp: 0.08,
-    /** Hauteur visée par la caméra (y du plan de jeu) : centre de l'action. */
-    cameraTargetY: 400,
+    /** Hauteur visée par la caméra (y du plan de jeu) : milieu exact, pour que le doigt corresponde à la hauteur. */
+    cameraTargetY: 360,
     /** Longueur du Canadair à l'écran, en px du plan de jeu. */
     planeLengthPx: 200,
     /** Densité de pixels maximale (performance). */
