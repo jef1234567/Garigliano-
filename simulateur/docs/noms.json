@@ -1,0 +1,2127 @@
+{
+ "up": {
+  "module": "(supprimé)",
+  "nom": "-",
+  "role": "Object.defineProperty de l'enrobage esbuild (inutile avec les modules ES)"
+ },
+ "Op": {
+  "module": "(supprimé)",
+  "nom": "-",
+  "role": "Assistant d'export esbuild pour l'espace de noms uA"
+ },
+ "uA": {
+  "module": "three",
+  "nom": "THREE",
+  "role": "Espace de noms Three.js : import * as THREE from 'three' (uniquement dans src/scene/)"
+ },
+ "DE": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "OrbitControls",
+  "role": "Commandes d'orbite de la caméra"
+ },
+ "Ng": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "Controls",
+  "role": "Classe de base des commandes (interne à three)"
+ },
+ "ky": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "my": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "uy": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "Oy": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "Ty": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "dy": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "Ny": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "Yy": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "Vy": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "qy": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "Jy": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "fy": {
+  "module": "three/addons/controls/OrbitControls.js",
+  "nom": "(interne)",
+  "role": "Gestionnaire interne d'OrbitControls, fourni par three/addons"
+ },
+ "hE": {
+  "module": "three/addons/utils/BufferGeometryUtils.js",
+  "nom": "mergeGeometries",
+  "role": "Fusion de géométries"
+ },
+ "op": {
+  "module": "three/addons/utils/BufferGeometryUtils.js",
+  "nom": "mergeAttributes",
+  "role": "Fusion d'attributs (interne à mergeGeometries)"
+ },
+ "Ge": {
+  "module": "src/calcul/aleatoire.js",
+  "nom": "creerAleatoire",
+  "role": "Générateur pseudo-aléatoire déterministe (graine entière) renvoyant une fonction () => [0,1)"
+ },
+ "OE": {
+  "module": "src/calcul/aleatoire.js",
+  "nom": "tirageNormal",
+  "role": "Tirage approximativement normal : somme de 6 tirages, (s - 3) / Math.SQRT1_2 (formule conservée telle quelle)"
+ },
+ "TE": {
+  "module": "src/calcul/aleatoire.js",
+  "nom": "quantileTrie",
+  "role": "Valeur au rang p (0..1) d'un tableau trié, indice arrondi et borné"
+ },
+ "dU": {
+  "module": "src/calcul/aleatoire.js",
+  "nom": "mediane",
+  "role": "Médiane d'un tableau de nombres (0 si vide)"
+ },
+ "go": {
+  "module": "src/calcul/aleatoire.js",
+  "nom": "moyenne",
+  "role": "Moyenne d'un tableau de nombres (0 si vide)"
+ },
+ "Dc": {
+  "module": "src/calcul/air.js",
+  "nom": "densiteAir",
+  "role": "Masse volumique de l'air (kg/m³) selon l'altitude (atmosphère standard)"
+ },
+ "OU": {
+  "module": "src/calcul/air.js",
+  "nom": "K_VOILE",
+  "role": "Coefficient de vitesse de descente EPC : moyenne de 5,3/√130 et 5,9/√165 (BEA-É)"
+ },
+ "hc": {
+  "module": "src/calcul/air.js",
+  "nom": "vitesseDescente",
+  "role": "Vitesse de descente stabilisée (m/s) pour une masse et une altitude"
+ },
+ "lc": {
+  "module": "src/calcul/air.js",
+  "nom": "RAYON_VOILE",
+  "role": "Rayon équivalent de la voile de 460/π (√(460/π))"
+ },
+ "Tp": {
+  "module": "src/calcul/air.js",
+  "nom": "RAYON_AIR_ENTRAINE",
+  "role": "Rayon du volume d'air entraîné par la voile (0,66 × lc / 2)"
+ },
+ "dp": {
+  "module": "src/calcul/air.js",
+  "nom": "VOLUME_AIR_ENTRAINE",
+  "role": "Demi-sphère d'air entraîné (masse ajoutée = densité × volume)"
+ },
+ "YE": {
+  "module": "src/calcul/vent.js",
+  "nom": "profilVent",
+  "role": "Profil de vent (sol, couche, hauteur) dans le repère de l'axe ; renvoie (h, sortie) => sortie {a, c}. mode 'mesure' = ce que voit l'équipage"
+ },
+ "Np": {
+  "module": "src/calcul/vent.js",
+  "nom": "champRafales",
+  "role": "Champ de rafales spatialement corrélé (7 ondes, tirages consommés dans l'ordre d'origine) ; renvoie (x, c, h, t, vent, sortie)"
+ },
+ "Vo": {
+  "module": "src/calcul/saut.js",
+  "nom": "ventMoyen (interne)",
+  "role": "Objet de travail {a, c} réutilisé par trajectoireSaut pour le vent moyen"
+ },
+ "uU": {
+  "module": "src/calcul/saut.js",
+  "nom": "ventRafale (interne)",
+  "role": "Objet de travail {a, c} réutilisé par trajectoireSaut pour la rafale"
+ },
+ "Sc": {
+  "module": "src/calcul/saut.js",
+  "nom": "trajectoireSaut",
+  "role": "Intègre pas à pas la trajectoire d'un para (chute, extraction, gonflage, descente, gaine) jusqu'au sol"
+ },
+ "Yp": {
+  "module": "src/calcul/saut.js",
+  "nom": "calculEquipage",
+  "role": "Calcul du point de largage par l'équipage (para nominal, vent connu) : {V, np, Ls, nom, xV, cAx}"
+ },
+ "dE": {
+  "module": "src/calcul/saut.js",
+  "nom": "simulerLargage",
+  "role": "Simule tous les sauts de la colonne (ordre des tirages conservé) : {J, ...calculEquipage}"
+ },
+ "NE": {
+  "module": "src/calcul/securite.js",
+  "nom": "NORMES_VENT_EPC",
+  "role": "Tableau des vents sol maximaux par niveau, plage de hauteur, jour/nuit"
+ },
+ "qp": {
+  "module": "src/calcul/securite.js",
+  "nom": "limiteVentSol",
+  "role": "Limite de vent sol applicable : {v} ou {n: true} (nuit interdite) ou {h: true, min} (hauteur hors tableau)"
+ },
+ "Vp": {
+  "module": "src/calcul/bilan.js",
+  "nom": "pointRegroupementReglages",
+  "role": "Point de regroupement des réglages (prPos/prCote ou point libre prX/prC)"
+ },
+ "kc": {
+  "module": "src/calcul/bilan.js",
+  "nom": "calculerBilan",
+  "role": "Bilan complet d'un largage (posés, ZMT nécessaire, capacité, passages proches, regroupement) ; accepte le crochet du plan"
+ },
+ "(nouveau) calculer": {
+  "module": "src/calcul/moteur.js",
+  "nom": "calculer",
+  "role": "Point d'entrée pur et synchrone du calcul : calculer({params, graine, zone, plan, tirages}) -> {res, planCalc}"
+ },
+ "(nouveau) appliquerAvant": {
+  "module": "src/calcul/moteur.js",
+  "nom": "appliquerAvant",
+  "role": "Copie des params avec avions = plan.av.length et paras = max(2, longueurs des avions)"
+ },
+ "(nouveau) calcul.worker": {
+  "module": "src/calcul/calcul.worker.js",
+  "nom": "onmessage",
+  "role": "Fil de calcul : {id, entree} -> postMessage({id, sortie})"
+ },
+ "(nouveau) demanderCalcul": {
+  "module": "src/calcul/client.js",
+  "nom": "demanderCalcul",
+  "role": "Demande un calcul au Worker (dernier appel gagnant, mode progressif 6 puis 24 tirages, repli direct)"
+ },
+ "mc": {
+  "module": "src/donnees/unites.js",
+  "nom": "ORDRE_UNITES",
+  "role": "Ordre de tri par défaut des unités : S1, CDT, S2, APP, S3"
+ },
+ "Oc": {
+  "module": "src/donnees/unites.js",
+  "nom": "NOMS_UNITES",
+  "role": "Noms par défaut des unités de la compagnie exemple (copie modifiable dans etat.nomsUnites)"
+ },
+ "qE": {
+  "module": "src/donnees/unites.js",
+  "nom": "ROLES_CLES",
+  "role": "Rôles suivis dans la répartition : chef, radio, sante, appui (libellés pluriels)"
+ },
+ "uc": {
+  "module": "src/donnees/unites.js",
+  "nom": "COULEURS_UNITES",
+  "role": "Palette de 8 couleurs d'unités"
+ },
+ "VU": {
+  "module": "src/donnees/unites.js",
+  "nom": "compagnieExemple",
+  "role": "Construit la compagnie exemple de 120 paras (id, f, u, g, r, b, s)"
+ },
+ "ui": {
+  "module": "src/calcul/plan/effectif.js",
+  "nom": "couleurUnite",
+  "role": "Couleur d'une unité selon son rang dans une liste d'unités (#ccc si absente)"
+ },
+ "qU": {
+  "module": "src/calcul/plan/effectif.js",
+  "nom": "unitesTriees",
+  "role": "Unités présentes dans une liste de paras, triées selon ORDRE_UNITES puis ordre d'apparition"
+ },
+ "TU": {
+  "module": "src/calcul/plan/effectif.js",
+  "nom": "groupesSautant",
+  "role": "Regroupe les paras d'une liste par binôme (u|b), les autres seuls ; ordre d'apparition conservé"
+ },
+ "eC.HA": {
+  "module": "src/calcul/plan/effectif.js",
+  "nom": "lireTableauEffectif",
+  "role": "Lit un tableau collé (fonction;unité;groupe;rôle;binôme;rang) -> [paras, lignesIllisibles]"
+ },
+ "eC.f": {
+  "module": "src/calcul/plan/effectif.js",
+  "nom": "tableauEffectif",
+  "role": "Écrit l'effectif au format texte de l'onglet Échanger (en-tête fonction;unite;groupe;role;binome;rang_cdt)"
+ },
+ "Jp": {
+  "module": "src/calcul/plan/repartition.js",
+  "nom": "ordonnerAvion",
+  "role": "Ordre de saut dans un avion : binômes ensemble, chef titulaire au milieu de son unité, unités dans l'ordre"
+ },
+ "JU": {
+  "module": "src/calcul/plan/repartition.js",
+  "nom": "repartirAvions",
+  "role": "Répartit l'effectif dans nAv avions (mode 'bloc' ou 'equilibre', capacité cap = 116 par défaut) puis ordonne chaque avion"
+ },
+ "JE": {
+  "module": "src/calcul/plan/repartition.js",
+  "nom": "indexPlaces",
+  "role": "Index id -> [avion, place] d'une répartition av"
+ },
+ "fU": {
+  "module": "src/calcul/plan/repartition.js",
+  "nom": "affecterParas",
+  "role": "Associe à chaque saut simulé le para du plan (champ p) en sautant les avions manquants ; renvoie les sauts affectés"
+ },
+ "Yc": {
+  "module": "src/calcul/plan/repartition.js",
+  "nom": "partsParRole",
+  "role": "Pour chaque rôle clé : nombre par avion, total et plus forte part"
+ },
+ "ZU": {
+  "module": "src/calcul/plan/repartition.js",
+  "nom": "commandement",
+  "role": "Pour chaque unité : titulaire du commandement, présent, relève ou personne"
+ },
+ "Vc": {
+  "module": "src/calcul/plan/repartition.js",
+  "nom": "ecartsBinomes",
+  "role": "Écarts au poser entre membres d'un même binôme, triés décroissants"
+ },
+ "Tc": {
+  "module": "src/calcul/plan/sol.js",
+  "nom": "pointsRegroupement",
+  "role": "Points de regroupement par unité (médiane des posers, côté choisi, écartement 110 m, points imposés main)"
+ },
+ "PU": {
+  "module": "src/calcul/plan/sol.js",
+  "nom": "rejoindre",
+  "role": "Calcule pour un saut : R, dist, prep, tm, tr (mise en ordre puis marche vers son regroupement)"
+ },
+ "dc": {
+  "module": "src/calcul/plan/sol.js",
+  "nom": "tiragesRegroupement",
+  "role": "Tirages du regroupement au sol (n = 24 par défaut) : blessés, égarés ; tirages dans l'ordre d'origine"
+ },
+ "fE": {
+  "module": "src/calcul/plan/sol.js",
+  "nom": "regroupesAvant",
+  "role": "Nombre moyen (sur les tirages compacts) de paras regroupés avant t, pour une unité ou toutes (u falsy)"
+ },
+ "Nc": {
+  "module": "src/calcul/plan/sol.js",
+  "nom": "tempsPret",
+  "role": "Médiane sur les tirages compacts de l'instant où une unité atteint le seuil (Infinity sinon)"
+ },
+ "qc": {
+  "module": "src/calcul/plan/sol.js",
+  "nom": "croisements",
+  "role": "Nombre de croisements d'itinéraires vers les regroupements entre unités différentes"
+ },
+ "fp": {
+  "module": "src/calcul/plan/sol.js",
+  "nom": "positionEnMarche",
+  "role": "Position [x, c] d'un para à l'instant t sur sa marche vers son regroupement"
+ },
+ "Jc": {
+  "module": "src/calcul/plan/sol.js",
+  "nom": "couverture",
+  "role": "Couverture des 8 secteurs de la zone à l'instant t (armes collectives et autres paras à portée)"
+ },
+ "fc": {
+  "module": "src/calcul/plan/objectif.js",
+  "nom": "carteItineraires",
+  "role": "Carte des temps de marche depuis l'objectif (Dijkstra sur grille 40 m, pente, bois, nuit) ; renvoie (x, c) => {t, d, mont, L} | null"
+ },
+ "vp": {
+  "module": "src/calcul/plan/materiel.js",
+  "nom": "COLIS_DEFAUT",
+  "role": "Colis par défaut du plan (munitions, mortier, lot santé)"
+ },
+ "Pc": {
+  "module": "src/calcul/plan/materiel.js",
+  "nom": "recupererColis",
+  "role": "Position, équipe, heure de prise et de remise au regroupement de chaque colis"
+ },
+ "lt": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "RAD",
+  "role": "π / 180"
+ },
+ "qo": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "joursJ2000",
+  "role": "Jours depuis J2000 pour un instant en ms"
+ },
+ "VE": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "OBLIQUITE",
+  "role": "Obliquité de l'écliptique (rad)"
+ },
+ "Zc": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "ascensionDroite",
+  "role": "Ascension droite depuis longitude/latitude écliptiques"
+ },
+ "Lc": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "declinaison",
+  "role": "Déclinaison depuis longitude/latitude écliptiques"
+ },
+ "zc": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "coordSoleil",
+  "role": "Coordonnées équatoriales du Soleil {d, a}"
+ },
+ "NU": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "coordLune",
+  "role": "Coordonnées équatoriales de la Lune {a, d, k}"
+ },
+ "YU": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "hauteurAstre",
+  "role": "Hauteur (°) d'un astre au-dessus de l'horizon"
+ },
+ "ia": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "hauteurSoleil",
+  "role": "Hauteur du Soleil (°) à l'instant ms, latitude, longitude"
+ },
+ "LU": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "hauteurLune",
+  "role": "Hauteur de la Lune (°) corrigée de la parallaxe"
+ },
+ "Wc": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "fractionEclairee",
+  "role": "Fraction éclairée de la Lune (0..1)"
+ },
+ "zU": {
+  "module": "src/calcul/ephemerides.js",
+  "nom": "lumiereDuJour",
+  "role": "Libellé de lumière : jour, crépuscule civil, crépuscule nautique, nuit noire"
+ },
+ "bc": {
+  "module": "src/terrain/zones.js",
+  "nom": "ZONES",
+  "role": "Zones réelles Ger-Azet et Wright (relief 7×7, photo et masque de bois importés en ?raw), complétées par completerZone"
+ },
+ "PE": {
+  "module": "src/terrain/zones.js",
+  "nom": "ZONES",
+  "role": "Alias de bc : même objet ZONES"
+ },
+ "<ForInStatement> (for e in PE) LE(PE[e])": {
+  "module": "src/terrain/zones.js",
+  "nom": "(au chargement du module)",
+  "role": "Complète chaque zone de ZONES avec completerZone"
+ },
+ "Lp": {
+  "module": "src/terrain/cadre.js",
+  "nom": "metresParDegreLat",
+  "role": "Mètres par degré de latitude (latitude en radians)"
+ },
+ "_c": {
+  "module": "src/terrain/cadre.js",
+  "nom": "metresParDegreLon",
+  "role": "Mètres par degré de longitude (latitude en radians)"
+ },
+ "LE": {
+  "module": "src/terrain/cadre.js",
+  "nom": "completerZone",
+  "role": "Ajoute mla, mlo, hx, hy à une zone et la renvoie (mutation)"
+ },
+ "$c": {
+  "module": "src/terrain/cadre.js",
+  "nom": "versLocal",
+  "role": "Latitude, longitude -> [E, N] en mètres autour du centre de la zone"
+ },
+ "AC": {
+  "module": "src/terrain/cadre.js",
+  "nom": "versGeo",
+  "role": "[E, N] en mètres -> [latitude, longitude]"
+ },
+ "zp": {
+  "module": "src/terrain/cadre.js",
+  "nom": "repereZone",
+  "role": "Repère de la ZMT : en(x, c) -> [E, N] et loc(E, N) -> [x, c] selon axe, cE, cN"
+ },
+ "(nouveau) cleZone": {
+  "module": "src/terrain/cadre.js",
+  "nom": "cleZone",
+  "role": "Clé de zone : reglages.zone + (zone ? zone.la + ',' + zone.lo : '') [e.cle() de eC]"
+ },
+ "ZE": {
+  "module": "src/terrain/echantillon.js",
+  "nom": "altitudeZone",
+  "role": "Altitude interpolée (bilinéaire) de la grille de relief d'une zone en (E, N)"
+ },
+ "bU": {
+  "module": "src/terrain/echantillon.js",
+  "nom": "interfaceTerrain",
+  "role": "Interface terrain {z, F, ref, ter(x,c), bois(x,c)} ; terrain école : blobs et strips de bois tirés avec la graine 77"
+ },
+ "(nouveau) zonePourCalcul": {
+  "module": "src/terrain/echantillon.js",
+  "nom": "zonePourCalcul",
+  "role": "Copie sérialisable d'une zone pour le Worker : la, lo, mla, mlo, hx, hy, hla, hlo, z, lats, lons, bits (sans im, img, mask) ; null si zone null"
+ },
+ "vc": {
+  "module": "src/terrain/chargement.js",
+  "nom": "chargerImage",
+  "role": "Charge une image (data URL) -> Promise<Image>"
+ },
+ "ga": {
+  "module": "src/terrain/chargement.js",
+  "nom": "preparerZone",
+  "role": "Décode la photo (im) et le masque des bois (bits 500×500) d'une zone ; idempotent"
+ },
+ "WU": {
+  "module": "src/terrain/chargement.js",
+  "nom": "URL_WMS_IGN",
+  "role": "Préfixe des requêtes WMS de la Géoplateforme IGN"
+ },
+ "Xc": {
+  "module": "src/terrain/chargement.js",
+  "nom": "lireCommeDataURL",
+  "role": "Blob -> data URL"
+ },
+ "BC": {
+  "module": "src/terrain/chargement.js",
+  "nom": "zoneDepuisIGN",
+  "role": "Construit une zone libre depuis l'IGN (photo, relief BIL ou altimétrie, bois) ; progres(texte) informe"
+ },
+ "#zsv.onclick (contenu)": {
+  "module": "src/terrain/chargement.js",
+  "nom": "zonePourFichier",
+  "role": "Prépare l'enregistrement d'une zone : {nom de fichier ZMT_…json, texte JSON type zmt-a400m}"
+ },
+ "#zfi.onchange (validation)": {
+  "module": "src/terrain/chargement.js",
+  "nom": "lireFichierZone",
+  "role": "Valide un fichier de zone et renvoie {zone (complétée par completerZone, non décodée), reg} ou lève une erreur"
+ },
+ "hi": {
+  "module": "src/etat.js",
+  "nom": "REGLAGES_BASE",
+  "role": "Réglages de base (exporté par src/etat.js)"
+ },
+ "BA": {
+  "module": "src/etat.js",
+  "nom": "etat.reglages",
+  "role": "Réglages courants"
+ },
+ "NB": {
+  "module": "src/etat.js",
+  "nom": "etat.zone",
+  "role": "Zone réelle affichée"
+ },
+ "Oo": {
+  "module": "src/etat.js",
+  "nom": "etat.zoneLibre",
+  "role": "Dernière zone libre chargée"
+ },
+ "JB": {
+  "module": "src/etat.js",
+  "nom": "etat.terrain",
+  "role": "Interface terrain du fil principal"
+ },
+ "yU": {
+  "module": "src/etat.js",
+  "nom": "etat.graine",
+  "role": "Graine (7)"
+ },
+ "cA": {
+  "module": "src/etat.js",
+  "nom": "etat.res",
+  "role": "Résultat du bilan"
+ },
+ "Mi": {
+  "module": "src/etat.js",
+  "nom": "etat.nuit",
+  "role": "Saut de nuit"
+ },
+ "Si": {
+  "module": "src/etat.js",
+  "nom": "T_DEBUT",
+  "role": "Début de la frise, -12 s (exporté par src/etat.js)"
+ },
+ "TA": {
+  "module": "src/etat.js",
+  "nom": "etat.t",
+  "role": "Temps courant"
+ },
+ "kE": {
+  "module": "src/etat.js",
+  "nom": "etat.lecture",
+  "role": "Lecture en cours"
+ },
+ "ht": {
+  "module": "src/etat.js",
+  "nom": "etat.tSol",
+  "role": "Tous au sol + 6 s"
+ },
+ "ki": {
+  "module": "src/etat.js",
+  "nom": "etat.tFin",
+  "role": "Fin de la frise"
+ },
+ "QB": {
+  "module": "src/etat.js",
+  "nom": "etat.scene",
+  "role": "API de la scène 3D"
+ },
+ "Jt": {
+  "module": "src/etat.js",
+  "nom": "etat.camAuto",
+  "role": "Caméra automatique"
+ },
+ "MB": {
+  "module": "src/etat.js",
+  "nom": "etat.camMode",
+  "role": "Mode de caméra"
+ },
+ "re": {
+  "module": "src/etat.js",
+  "nom": "etat.camTransition",
+  "role": "Avancement de transition de caméra"
+ },
+ "SE": {
+  "module": "src/etat.js",
+  "nom": "etat.camDepart",
+  "role": "Départ de transition de caméra"
+ },
+ "qt": {
+  "module": "src/etat.js",
+  "nom": "etat.paraSuivi",
+  "role": "Para suivi"
+ },
+ "MU": {
+  "module": "src/etat.js",
+  "nom": "etat.regardLacet",
+  "role": "Lacet du regard (yeux du para)"
+ },
+ "DU": {
+  "module": "src/etat.js",
+  "nom": "etat.regardTangage",
+  "role": "Tangage du regard (yeux du para)"
+ },
+ "At": {
+  "module": "src/etat.js",
+  "nom": "etat.planActif / src/plan/plan.js",
+  "role": "Objet plan : remplacé par l'API exportée de src/plan/plan.js (voir contrat) ; le drapeau on devient etat.planActif"
+ },
+ "At.sv": {
+  "module": "src/etat.js",
+  "nom": "etat.reglagesHorsPlan",
+  "role": "[avions, paras] hors plan"
+ },
+ "Ip": {
+  "module": "src/etat.js",
+  "nom": "etat.cleScene",
+  "role": "Clé de reconstruction de la scène"
+ },
+ "Uc": {
+  "module": "src/etat.js",
+  "nom": "etat.ventAnim",
+  "role": "Profil de vent de l'animation"
+ },
+ "sc": {
+  "module": "src/etat.js",
+  "nom": "etat.figee",
+  "role": "Animation suspendue"
+ },
+ "uo": {
+  "module": "src/etat.js",
+  "nom": "etat.mobile",
+  "role": "Affichage mobile ou tactile"
+ },
+ "eC.B": {
+  "module": "src/etat.js",
+  "nom": "etat.plan",
+  "role": "Données du plan (persistées)"
+ },
+ "eC.t": {
+  "module": "src/etat.js",
+  "nom": "etat.planActif",
+  "role": "Planification active"
+ },
+ "eC.o": {
+  "module": "src/etat.js",
+  "nom": "etat.onglet",
+  "role": "Onglet de planification affiché"
+ },
+ "eC.i": {
+  "module": "src/etat.js",
+  "nom": "etat.planCalc.PR",
+  "role": "Points de regroupement par unité (calculés par le moteur)"
+ },
+ "eC.g": {
+  "module": "src/etat.js",
+  "nom": "etat.planCalc.tirages",
+  "role": "Tirages du regroupement (forme compacte)"
+ },
+ "eC.n": {
+  "module": "src/etat.js",
+  "nom": "etat.planCalc.arrivees",
+  "role": "Arrivées par unité (itinéraire, pret, arr)"
+ },
+ "eC.Q": {
+  "module": "src/etat.js",
+  "nom": "etat.planCalc.colis",
+  "role": "Colis récupérés"
+ },
+ "eC.a": {
+  "module": "src/calcul/moteur.js",
+  "nom": "(cache interne)",
+  "role": "Fonction d'itinéraires mise en cache dans le moteur (clé eC.G)"
+ },
+ "eC.G": {
+  "module": "src/calcul/moteur.js",
+  "nom": "(cache interne)",
+  "role": "Clé du cache d'itinéraires : obj.x, obj.c, cle, axe, zL, zW, marche, nuit, cE, cN"
+ },
+ "eC.E": {
+  "module": "src/etat.js",
+  "nom": "etat.selectionOrdre",
+  "role": "Place sélectionnée pour un échange (onglet Ordre de saut)"
+ },
+ "eC.eA": {
+  "module": "src/plan/plan.js",
+  "nom": "(variable locale) curseurEnCours",
+  "role": "Un curseur (data-r) du plan est en cours de manipulation : ne pas redessiner l'onglet"
+ },
+ "ext.Oc (X.Oc muté)": {
+  "module": "src/etat.js",
+  "nom": "etat.nomsUnites",
+  "role": "Noms affichés des unités"
+ },
+ "ext.M": {
+  "module": "src/etat.js",
+  "nom": "etat.meteo",
+  "role": "Prévision météo enregistrée"
+ },
+ "tC": {
+  "module": "src/plan/persistance.js",
+  "nom": "CLE_PLAN",
+  "role": "Clé localStorage du plan : 'largage-a400m-plan'"
+ },
+ "Hp": {
+  "module": "src/plan/persistance.js",
+  "nom": "CLE_REGLAGES",
+  "role": "Clé localStorage des réglages : 'largage-a400m-2'"
+ },
+ "ext.LK": {
+  "module": "src/plan/persistance.js",
+  "nom": "CLE_MODELES",
+  "role": "Clé localStorage de la bibliothèque : 'largage-a400m-modeles' (et '-sup' pour les modèles supprimés)"
+ },
+ "ext.MK": {
+  "module": "src/plan/persistance.js",
+  "nom": "CLE_METEO",
+  "role": "Clé localStorage de la météo : 'largage-a400m-meteo'"
+ },
+ "(nouveau) lireJSON": {
+  "module": "src/plan/persistance.js",
+  "nom": "lireJSON",
+  "role": "Lit une clé localStorage en JSON (défaut si absente ou illisible)"
+ },
+ "(nouveau) ecrireJSON": {
+  "module": "src/plan/persistance.js",
+  "nom": "ecrireJSON",
+  "role": "Écrit une clé localStorage en JSON (erreurs ignorées)"
+ },
+ "<TryStatement> (lecture de Hp)": {
+  "module": "src/plan/persistance.js",
+  "nom": "chargerReglages",
+  "role": "Réglages enregistrés fusionnés sur REGLAGES_BASE ; zone 'libre' ramenée à 'ecole'"
+ },
+ "Xt (fin : localStorage.setItem(Hp))": {
+  "module": "src/plan/persistance.js",
+  "nom": "sauverReglages",
+  "role": "Enregistre les réglages (avec avions/paras hors plan si le plan est actif)"
+ },
+ "eC.A": {
+  "module": "src/plan/persistance.js",
+  "nom": "planDefaut",
+  "role": "Plan par défaut : compagnie exemple, 2 avions, mode equilibre, colis, seuils et durées"
+ },
+ "eC (try localStorage tC)": {
+  "module": "src/plan/persistance.js",
+  "nom": "chargerPlan",
+  "role": "Plan enregistré (si L et av valides) fusionné sur planDefaut(), Lall = Lall || L ; sinon planDefaut()"
+ },
+ "eC.p": {
+  "module": "src/plan/persistance.js",
+  "nom": "sauverPlan",
+  "role": "Enregistre etat.plan dans localStorage (erreurs ignorées)"
+ },
+ "eC change #pif": {
+  "module": "src/plan/persistance.js",
+  "nom": "lirePlanFichier",
+  "role": "Valide un fichier plan-a400m (≤ 8 avions, ≤ 116 par avion, ≤ 928 paras) et renvoie le nouveau plan ; lève sinon"
+ },
+ "eC": {
+  "module": "src/plan/plan.js",
+  "nom": "initialiserPlan",
+  "role": "Crée les onglets de #pp, charge etat.plan, branche les événements délégués ; remplace la fonction eC"
+ },
+ "eC.c": {
+  "module": "src/plan/plan.js",
+  "nom": "ONGLETS",
+  "role": "Liste ordonnée des onglets [id, titre, module] (nouvelle organisation)"
+ },
+ "eC.U": {
+  "module": "src/plan/plan.js",
+  "nom": "unitesEngagees",
+  "role": "Unités de plan.ordre ayant au moins un para engagé (plan.L)"
+ },
+ "eC.s": {
+  "module": "src/plan/plan.js",
+  "nom": "nomUnite",
+  "role": "Nom affiché d'une unité : etat.nomsUnites[u] || u"
+ },
+ "eC.I": {
+  "module": "src/plan/plan.js",
+  "nom": "effectifUnite",
+  "role": "Nombre de paras engagés d'une unité (toutes si u falsy)"
+ },
+ "eC.H": {
+  "module": "src/plan/plan.js",
+  "nom": "pastilleUnite",
+  "role": "HTML de la pastille de couleur d'une unité"
+ },
+ "eC.K": {
+  "module": "src/plan/plan.js",
+  "nom": "recalculerPlan",
+  "role": "Enregistre le plan puis lance recalculer() [At.recalc]"
+ },
+ "eC.r": {
+  "module": "src/plan/plan.js",
+  "nom": "repartirAuto",
+  "role": "Répartit l'effectif (repartirAvions avec capaciteMax), place dans les sièges, nettoie abs, efface la sélection"
+ },
+ "eC.h": {
+  "module": "src/plan/plan.js",
+  "nom": "objectifCourant",
+  "role": "Objectif du plan ; le recrée (fin de zone + 700 m, gauche - 900 m) si absent ou d'une autre zone (mutation de etat.plan.obj)"
+ },
+ "eC.j": {
+  "module": "src/calcul/moteur.js",
+  "nom": "crochetPlan (interne)",
+  "role": "Crochet du bilan : affecterParas, pointsRegroupement, rejoindre ; mémorise PR"
+ },
+ "eC.R": {
+  "module": "src/plan/plan.js",
+  "nom": "preparerCalcul",
+  "role": "Avant calcul : reglages.avions/paras tirés du plan, main remis à zéro si la zone change, objectif résolu [At.avant + h()]"
+ },
+ "eC.F": {
+  "module": "src/plan/plan.js",
+  "nom": "appliquerResultatsPlan",
+  "role": "Après calcul : affiche regroupements, itinéraires, objectif et colis dans la scène, redessine l'onglet [partie affichage de At.apres]"
+ },
+ "eC.w": {
+  "module": "src/plan/plan.js",
+  "nom": "segment",
+  "role": "HTML d'un groupe de boutons data-s lié à une clé du plan"
+ },
+ "eC.M": {
+  "module": "src/plan/plan.js",
+  "nom": "curseur",
+  "role": "HTML d'un curseur data-r lié à une clé du plan"
+ },
+ "eC.y": {
+  "module": "src/plan/plan.js",
+  "nom": "alerte",
+  "role": "HTML d'un paragraphe d'alerte (classe al, al ok si ok)"
+ },
+ "eC.L": {
+  "module": "src/plan/plan.js",
+  "nom": "rendre",
+  "role": "Redessine l'onglet courant dans #pc (sauf curseur en cours ou zone de texte active), puis dessiner() et apresRenduOnglet() [At.rendre]"
+ },
+ "eC.W": {
+  "module": "src/plan/plan.js",
+  "nom": "dessiner",
+  "role": "Dessine les canevas de l'onglet courant (onglet.dessiner) [At.dessin]"
+ },
+ "eC.N": {
+  "module": "src/ui/outils.js",
+  "nom": "preparerCanvas",
+  "role": "Dimensionne un canevas (rapport de pixels ≤ 2, police 11,5 px) -> [ctx, largeur, hauteur] ; largeur par défaut 300"
+ },
+ "eC.z": {
+  "module": "src/ui/outils.js",
+  "nom": "telecharger",
+  "role": "Enregistre un fichier (window.claude.use('downloads') si présent, sinon lien de téléchargement) ; lève en cas d'échec"
+ },
+ "eC.gA": {
+  "module": "src/plan/exports.js",
+  "nom": "EXPORTS",
+  "role": "Exports {plan, csv, geo, fiche} de l'onglet Échanger"
+ },
+ "eC.gA.plan": {
+  "module": "src/plan/exports.js",
+  "nom": "exporterPlan",
+  "role": "plan_de_saut.json"
+ },
+ "eC.gA.csv": {
+  "module": "src/plan/exports.js",
+  "nom": "exporterOrdreDeSaut",
+  "role": "Bouton « Ordre de saut (Excel) » : appelle exporterPlanChargement (comportement réel d'origine, window.__A400.csv)"
+ },
+ "eC.gA.geo": {
+  "module": "src/plan/exports.js",
+  "nom": "exporterGeoJSON",
+  "role": "calque_saut.geojson (zone, axe, objectif, regroupements, itinéraires, colis) ; zone réelle exigée"
+ },
+ "eC.gA.fiche": {
+  "module": "src/plan/exports.js",
+  "nom": "exporterFiche",
+  "role": "fiche_de_saut.html (unités, colis, avion manquant, ordre de saut par avion)"
+ },
+ "eC.ap": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "basculerUnite",
+  "role": "Engage ou désengage une unité (data-un) ; recalcule nAv, main, abs, colis, repartit et recalcule"
+ },
+ "eC.b": {
+  "module": "src/plan/plan.js",
+  "nom": "remplacerEffectif",
+  "role": "Remplace tout l'effectif (compagnie exemple ou tableau collé) puis repartit et recalcule"
+ },
+ "eC.u.eff": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "onglet",
+  "role": "Onglet Effectifs (unités seulement)"
+ },
+ "eC.u.cab": {
+  "module": "src/plan/onglets/aeronefs.js",
+  "nom": "onglet",
+  "role": "Onglet Aéronefs (ancien onglet Cabines + partie avions de l'ancien onglet Effectifs)"
+ },
+ "eC.u.ordre": {
+  "module": "src/plan/onglets/ordre.js",
+  "nom": "onglet",
+  "role": "Onglet Ordre de saut : mode de chargement, ordre des unités, échanges de places, vivre le saut"
+ },
+ "eC.u.avions": {
+  "module": "src/plan/onglets/repartition.js",
+  "nom": "onglet",
+  "role": "Onglet Répartition : parts par rôle et unité, avion manquant, commandement"
+ },
+ "eC.u.zone": {
+  "module": "src/plan/onglets/reglagesIntegres.js",
+  "nom": "ongletZone",
+  "role": "Onglet Zone : <p class='h' id='jn'> + réglages intégrés (data-gt=zone)"
+ },
+ "eC.u.largage": {
+  "module": "src/plan/onglets/reglagesIntegres.js",
+  "nom": "ongletLargage",
+  "role": "Onglet Largage : <p class='h' id='jn'> + réglages intégrés + normes"
+ },
+ "eC.u.meteo": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "onglet",
+  "role": "Onglet Météo (#mto)"
+ },
+ "eC.u.sol": {
+  "module": "src/plan/onglets/sol.js",
+  "nom": "onglet",
+  "role": "Onglet Au sol : montée en puissance, seuils, regroupements, couverture"
+ },
+ "eC.u.obj": {
+  "module": "src/plan/onglets/objectif.js",
+  "nom": "onglet",
+  "role": "Onglet Objectif"
+ },
+ "eC.u.mat": {
+  "module": "src/plan/onglets/materiel.js",
+  "nom": "onglet",
+  "role": "Onglet Matériel (colis)"
+ },
+ "eC.u.heure": {
+  "module": "src/plan/onglets/horaire.js",
+  "nom": "onglet",
+  "role": "Onglet Horaire : heure tenue, délais, tableau des heures et lumière"
+ },
+ "eC.u.exp": {
+  "module": "src/plan/onglets/echanges.js",
+  "nom": "onglet",
+  "role": "Onglet Échanger : effectif collé, exports, ouverture d'un plan"
+ },
+ "eC.O": {
+  "module": "src/plan/onglets/horaire.js",
+  "nom": "heureTenue",
+  "role": "Heure « objectif tenu » : plan.tenu ou demain 06:00"
+ },
+ "eC.l": {
+  "module": "src/plan/plan.js",
+  "nom": "coordonnees",
+  "role": "[latitude, longitude] de la zone réelle ou [43.6, 1.44] (Toulouse) [At.coord]"
+ },
+ "eC.J": {
+  "module": "src/plan/onglets/horaire.js",
+  "nom": "texteLumiereH",
+  "role": "« À H : …, lune … » pour l'heure H"
+ },
+ "eC get H": {
+  "module": "src/plan/plan.js",
+  "nom": "heureH",
+  "role": "Heure H (feu vert du premier avion) ou null [At.H]"
+ },
+ "eC get maxN": {
+  "module": "src/plan/plan.js",
+  "nom": "capaciteZone",
+  "role": "etat.res.maxN [At.maxN]"
+ },
+ "eC get zoneReelle": {
+  "module": "src/plan/plan.js",
+  "nom": "zoneReelle",
+  "role": "!!etat.zone [At.zoneReelle]"
+ },
+ "eC get on / set": {
+  "module": "src/plan/plan.js",
+  "nom": "activerPlan",
+  "role": "activerPlan(b) : etat.planActif = b, sélection effacée, plan retiré de la scène si b faux [At.set]"
+ },
+ "eC.maj": {
+  "module": "src/plan/plan.js",
+  "nom": "majPlan",
+  "role": "repartirAuto() puis recalculerPlan() [At.maj]"
+ },
+ "eC.sauver": {
+  "module": "src/plan/plan.js",
+  "nom": "sauverPlanCourant",
+  "role": "Enregistre le plan sans recalculer [At.sauver]"
+ },
+ "eC.couleur": {
+  "module": "src/plan/plan.js",
+  "nom": "couleurPara",
+  "role": "Couleur d'un saut selon l'unité de son para [At.couleur]"
+ },
+ "eC.PR / eC.pl": {
+  "module": "src/etat.js",
+  "nom": "etat.planCalc.PR / etat.plan",
+  "role": "Accesseurs remplacés par l'état partagé"
+ },
+ "ext.noms": {
+  "module": "src/plan/plan.js",
+  "nom": "appliquerNomsUnites",
+  "role": "Recopie plan.noms dans etat.nomsUnites"
+ },
+ "_t": {
+  "module": "src/ui/outils.js",
+  "nom": "$",
+  "role": "document.querySelector"
+ },
+ "zA": {
+  "module": "src/ui/outils.js",
+  "nom": "$",
+  "role": "document.querySelector"
+ },
+ "ext.$": {
+  "module": "src/ui/outils.js",
+  "nom": "$",
+  "role": "document.querySelector"
+ },
+ "hB": {
+  "module": "src/ui/outils.js",
+  "nom": "echapper",
+  "role": "Échappe & < > \" ' pour le HTML"
+ },
+ "ext.esc": {
+  "module": "src/ui/outils.js",
+  "nom": "echapper",
+  "role": "Idem hB"
+ },
+ "et": {
+  "module": "src/ui/outils.js",
+  "nom": "nombre",
+  "role": "Nombre au format fr-FR avec d décimales ; '–' si non fini"
+ },
+ "ext.nf": {
+  "module": "src/ui/outils.js",
+  "nom": "nombre",
+  "role": "Idem et"
+ },
+ "RB": {
+  "module": "src/ui/outils.js",
+  "nom": "nombreBrut",
+  "role": "Nombre au format fr-FR sans garde (Infinity -> '∞')"
+ },
+ "Wp": {
+  "module": "src/ui/outils.js",
+  "nom": "minutesOuJamais",
+  "role": "Secondes -> 'n min' ou 'jamais'"
+ },
+ "bp": {
+  "module": "src/ui/outils.js",
+  "nom": "dateCourte",
+  "role": "Date au format « lun. 3 févr., 06:00 »"
+ },
+ "ext.dt": {
+  "module": "src/ui/outils.js",
+  "nom": "dateCourte",
+  "role": "Idem bp"
+ },
+ "ao": {
+  "module": "src/ui/outils.js",
+  "nom": "heurePlusH",
+  "role": "Secondes -> « H+12 min » ou « H+1 h 05 »"
+ },
+ "Xp": {
+  "module": "src/ui/outils.js",
+  "nom": "versDatetimeLocal",
+  "role": "Date -> valeur d'un champ datetime-local (heure locale)"
+ },
+ "gc": {
+  "module": "src/ui/outils.js",
+  "nom": "duree",
+  "role": "Secondes signées -> « 1 min 05 s » ou « 1 h 02 »"
+ },
+ "zy": {
+  "module": "src/ui/outils.js",
+  "nom": "pointCardinal",
+  "role": "Cap -> nord, nord-est…"
+ },
+ "KU": {
+  "module": "src/ui/outils.js",
+  "nom": "formatCap",
+  "role": "Cap -> « 045° (nord-est) »"
+ },
+ "oc": {
+  "module": "src/ui/outils.js",
+  "nom": "formatVent",
+  "role": "m/s -> « 4,0 m/s (8 kt) »"
+ },
+ "jp": {
+  "module": "src/ui/outils.js",
+  "nom": "preparerCanvas",
+  "role": "Idem eC.N avec largeur par défaut 290 (passée en 3e argument)"
+ },
+ "(nouveau) telechargerSimple": {
+  "module": "src/ui/outils.js",
+  "nom": "telechargerSimple",
+  "role": "Téléchargement direct par lien (sans window.claude), utilisé par le plan de chargement"
+ },
+ "Rp": {
+  "module": "src/ui/reglages.js",
+  "nom": "SITUATIONS_DEPART",
+  "role": "Situations de départ du menu « Situation de départ »"
+ },
+ "KU/oc/jU (jU)": {
+  "module": "src/ui/reglages.js",
+  "nom": "(local) coucheActive",
+  "role": "Affiche les réglages de couche si reglages.couche"
+ },
+ "pp": {
+  "module": "src/ui/reglages.js",
+  "nom": "PANNEAUX",
+  "role": "Définition des 6 panneaux de réglages (zone, largage, vent, voile et sécurité, calcul de l'équipage, regroupement)"
+ },
+ "ac": {
+  "module": "src/ui/reglages.js",
+  "nom": "BLOCS_SPECIAUX",
+  "role": "Blocs HTML particuliers des panneaux : PLACE, NIV, ZONE, MVT"
+ },
+ "li": {
+  "module": "src/ui/reglages.js",
+  "nom": "construireReglages",
+  "role": "Construit #g (menu de situations, panneaux details, trajectoires, raz) et branche ses événements"
+ },
+ "ta": {
+  "module": "src/ui/reglages.js",
+  "nom": "synchroniserReglages",
+  "role": "Recopie etat.reglages dans les contrôles de #g, note de zone, normes du niveau"
+ },
+ "np": {
+  "module": "src/ui/reglages.js",
+  "nom": "(local) minuterie",
+  "role": "Minuterie du recalcul différé de 90 ms"
+ },
+ "Ic": {
+  "module": "src/ui/reglages.js",
+  "nom": "changerReglage",
+  "role": "Change une clé de réglage : zone -> changerZone ; sinon prLibre, synchronisation, recalcul différé de 90 ms"
+ },
+ "#pre.onchange": {
+  "module": "src/ui/reglages.js",
+  "nom": "(événement) situation de départ",
+  "role": "etat.reglages = {...REGLAGES_BASE, nuit: etat.nuit, ...situation} ; changerZone(true)"
+ },
+ "#raz.onclick": {
+  "module": "src/ui/reglages.js",
+  "nom": "(événement) revenir aux réglages de base",
+  "role": "etat.reglages = {...REGLAGES_BASE, nuit: etat.nuit} ; changerZone(true)"
+ },
+ "#zign.onclick": {
+  "module": "src/ui/reglages.js",
+  "nom": "(événement) charger depuis l'IGN",
+  "role": "Lit les coordonnées, zoneDepuisIGN, preparerZone, zone libre 1800 × 400, recalculer({reinit: true})"
+ },
+ "#zsv.onclick": {
+  "module": "src/ui/reglages.js",
+  "nom": "(événement) enregistrer la zone",
+  "role": "zonePourFichier puis telecharger ; message « Enregistrement refusé » si échec"
+ },
+ "#zop.onclick / #zfi.onchange": {
+  "module": "src/ui/reglages.js",
+  "nom": "(événement) ouvrir une zone",
+  "role": "lireFichierZone, preparerZone, réglages reg, recalculer({reinit: true})"
+ },
+ "#zpl.onclick": {
+  "module": "src/ui/reglages.js",
+  "nom": "(événement) déplacer la zone",
+  "role": "demanderPlacement({mode: 'zone'}, message)"
+ },
+ "#place.onclick": {
+  "module": "src/ui/reglages.js",
+  "nom": "(événement) placer le regroupement",
+  "role": "demanderPlacement({mode: 'regroupement'}, message)"
+ },
+ "#traj.onchange": {
+  "module": "src/ui/reglages.js",
+  "nom": "(événement) trajectoires",
+  "role": "scene.afficherTrajectoires = coché ; scene.majDonnees(...)"
+ },
+ "rp": {
+  "module": "src/ui/bilan.js",
+  "nom": "construireBilan",
+  "role": "Remplit #d (verdict, alertes, chiffres, canevas, explications, vérification) et branche « Copier le bilan »"
+ },
+ "Fp": {
+  "module": "src/ui/bilan.js",
+  "nom": "chiffresBilan",
+  "role": "Lignes [libellé, valeur] du bilan"
+ },
+ "Kp": {
+  "module": "src/ui/bilan.js",
+  "nom": "verdict",
+  "role": "[classe, phrase, conseil] selon les posés hors ZMT et la capacité"
+ },
+ "Wy": {
+  "module": "src/ui/bilan.js",
+  "nom": "afficherBilan",
+  "role": "Met à jour #vd, #al, #dl, #fo puis les deux canevas"
+ },
+ "cc": {
+  "module": "src/ui/bilan.js",
+  "nom": "dessinerPosers",
+  "role": "Canevas #pl : ZMT, axe, feu vert, posers, regroupement"
+ },
+ "hU": {
+  "module": "src/ui/bilan.js",
+  "nom": "dessinerMontee",
+  "role": "Canevas #gr : posés et regroupés dans le temps, curseur du temps courant"
+ },
+ "#cop.onclick": {
+  "module": "src/ui/bilan.js",
+  "nom": "copierBilan",
+  "role": "Copie le bilan texte dans le presse-papiers"
+ },
+ "Di": {
+  "module": "src/ui/chronologie.js",
+  "nom": "PART_AVANT_SOL",
+  "role": "Part de la frise réservée au saut avant la cassure (0,55)"
+ },
+ "xp": {
+  "module": "src/ui/chronologie.js",
+  "nom": "tempsDepuisFrise",
+  "role": "Position 0..1 de la frise -> temps"
+ },
+ "Cc": {
+  "module": "src/ui/chronologie.js",
+  "nom": "friseDepuisTemps",
+  "role": "Temps -> position 0..1 de la frise"
+ },
+ "Gc": {
+  "module": "src/ui/chronologie.js",
+  "nom": "(local) curseurFrise",
+  "role": "#tl : oninput -> etat.t, lecture arrêtée"
+ },
+ "ea": {
+  "module": "src/ui/chronologie.js",
+  "nom": "definirLecture",
+  "role": "Lecture ou pause ; libellé Pause / Rejouer / Lecture"
+ },
+ "#play.onclick + keydown Space": {
+  "module": "src/ui/chronologie.js",
+  "nom": "construireChronologie",
+  "role": "Branche #tl, #play et la barre d'espace"
+ },
+ "by": {
+  "module": "src/ui/chronologie.js",
+  "nom": "afficherMarqueurs",
+  "role": "Marqueurs Feu vert / Tous au sol / 80 % regroupés sous la frise"
+ },
+ "Qc (fin : #h1, #h2, #tl)": {
+  "module": "src/ui/chronologie.js",
+  "nom": "majHud",
+  "role": "Met à jour l'affichage tête haute (#h1, #h2) et la position de #tl ; appelé à chaque image par animer()"
+ },
+ "Xt": {
+  "module": "src/ui/app.js",
+  "nom": "recalculer",
+  "role": "Enchaînement d'origine Xt : prépare le plan, terrain, entrée, demanderCalcul (progressif), applique le résultat, redessine"
+ },
+ "setNuit": {
+  "module": "src/ui/app.js",
+  "nom": "definirNuit",
+  "role": "Change jour/nuit : etat.nuit, reglages.nuit, scene.nuit, synchroniserReglages, recalculer"
+ },
+ "mi": {
+  "module": "src/ui/app.js",
+  "nom": "afficherPanneau",
+  "role": "Panneau visible en mobile : 'v', 'g', 'd' ou 'p' (onglets #tabs) ; redessine bilan ou plan"
+ },
+ "#tabs.onclick": {
+  "module": "src/ui/app.js",
+  "nom": "(événement) onglets mobiles",
+  "role": "afficherPanneau(data-t)"
+ },
+ "Rt": {
+  "module": "src/ui/app.js",
+  "nom": "afficherMessage",
+  "role": "Message dans #msg (vide pour effacer)"
+ },
+ "SU": {
+  "module": "src/ui/app.js",
+  "nom": "changerZone",
+  "role": "Change de zone selon reglages.zone (école, libre, Ger-Azet, Wright) ; mode true/'garde'/undefined ; puis recalculer"
+ },
+ "Bpl": {
+  "module": "src/ui/app.js",
+  "nom": "basculerPlan",
+  "role": "Active ou désactive la planification (classes, #pp, #tp, restaure avions/paras), recalculer"
+ },
+ "ext.phase": {
+  "module": "src/ui/app.js",
+  "nom": "changerPhase",
+  "role": "Phase Préparer ou Jouer le plan (classe #app.jeu, maquettes, figer l'animation)"
+ },
+ "ext.mob": {
+  "module": "src/ui/app.js",
+  "nom": "(local) estMobileLarge",
+  "role": "innerWidth ≤ 900 ou pointeur grossier"
+ },
+ "ext.flips": {
+  "module": "src/ui/app.js",
+  "nom": "(local) basculesNuit",
+  "role": "Compteur anti-boucle de synchroniserNuit (3 au plus)"
+ },
+ "ext.lumiere": {
+  "module": "src/ui/app.js",
+  "nom": "texteLumiere",
+  "role": "Phrase « Heure H prévue … saut de jour/nuit » pour #jn"
+ },
+ "ext.syncNuit": {
+  "module": "src/ui/app.js",
+  "nom": "synchroniserNuit",
+  "role": "Déduit la nuit de l'heure H (soleil < -6°) et appelle definirNuit"
+ },
+ "ext.t3d / ext.vue3d": {
+  "module": "src/ui/app.js",
+  "nom": "vueTemporaire3D",
+  "role": "Affiche la 3D (classe vue3d) le temps d'un placement sur le terrain"
+ },
+ "ext document click capture": {
+  "module": "src/ui/app.js",
+  "nom": "(événement) placements et vivre le saut",
+  "role": "data-pr, #po, #zpl, #place -> vueTemporaire3D ; #oeil -> changerPhase(true, true)"
+ },
+ "(nouveau) demanderPlacement": {
+  "module": "src/ui/app.js",
+  "nom": "demanderPlacement",
+  "role": "Remplace e.placer et les modes pz/placing : etat.placement, caméra zone, panneau 3D, message"
+ },
+ "(nouveau) toucheTerrain": {
+  "module": "src/ui/app.js",
+  "nom": "(écouteur) terrainTouche",
+  "role": "Applique le placement selon son mode (bornes 2500 / 1900 / 5500 m d'origine)"
+ },
+ "eC (objet e).yeux": {
+  "module": "src/ui/app.js",
+  "nom": "vivreSaut",
+  "role": "Caméra « yeux » sur le para i, 6 s avant sa sortie, lecture [e.yeux]"
+ },
+ "cp/Cp/xU/lE + Dp": {
+  "module": "src/scene/animation.js",
+  "nom": "demarrerBoucle",
+  "role": "Boucle requestAnimationFrame : avance etat.t, animer(), qualité adaptative, événement tempsLent"
+ },
+ "resize": {
+  "module": "src/ui/app.js",
+  "nom": "(événement) resize",
+  "role": "dessinerPosers, dessinerMontee, dessiner (plan)"
+ },
+ "window.__A400": {
+  "module": "(supprimé)",
+  "nom": "-",
+  "role": "Passerelle remplacée par des imports"
+ },
+ "window.__S": {
+  "module": "(supprimé)",
+  "nom": "-",
+  "role": "Passerelle de test remplacée par etat.figee et les imports ; set/hold non repris"
+ },
+ "(nouveau) main": {
+  "module": "src/main.js",
+  "nom": "(module)",
+  "role": "Ordre de démarrage (voir contrat)"
+ },
+ "wi": {
+  "module": "src/scene/a400m.js",
+  "nom": "GEOMETRIE_A400M",
+  "role": "Méta-données de la géométrie de l'A400M (meta, decals) ; b64 importé de a400m_geometrie.txt?raw"
+ },
+ "ip": {
+  "module": "src/scene/a400m.js",
+  "nom": "TEXTURES_A400M",
+  "role": "Textures de l'A400M importées en ?raw"
+ },
+ "gp": {
+  "module": "src/scene/a400m.js",
+  "nom": "creerA400M",
+  "role": "Construit la maquette A400M : {modele, lampe, soute, materiauHelice, disque, feu(vert)}"
+ },
+ "Zy": {
+  "module": "src/scene/outils.js",
+  "nom": "base64VersTampon",
+  "role": "Chaîne base64 -> ArrayBuffer"
+ },
+ "Aa": {
+  "module": "src/scene/outils.js",
+  "nom": "textureCanvas",
+  "role": "CanvasTexture dessinée par une fonction (SRGB, anisotropie 8)"
+ },
+ "eo": {
+  "module": "src/scene/outils.js",
+  "nom": "colorer",
+  "role": "Rend une géométrie non indexée et ajoute un attribut color uniforme (sans uv)"
+ },
+ "So": {
+  "module": "src/scene/outils.js",
+  "nom": "placer",
+  "role": "Applique translation et rotation (Euler) à une géométrie"
+ },
+ "Bo": {
+  "module": "src/scene/paras.js",
+  "nom": "(local) capsule",
+  "role": "Capsule colorée placée (membres)"
+ },
+ "to": {
+  "module": "src/scene/paras.js",
+  "nom": "(local) boite",
+  "role": "Boîte colorée placée"
+ },
+ "ec": {
+  "module": "src/scene/paras.js",
+  "nom": "geometriePara",
+  "role": "Géométrie fusionnée d'un para au sol (false) ou en marche (true)"
+ },
+ "ap": {
+  "module": "src/scene/paras.js",
+  "nom": "geometrieVoile",
+  "role": "Géométrie fusionnée de la voile (allégée si mobile) avec suspentes"
+ },
+ "Ly": {
+  "module": "src/scene/terrain3d.js",
+  "nom": "(local) geometrieArbre",
+  "role": "Géométrie fusionnée d'un arbre (tronc et trois houppiers, graine 4)"
+ },
+ "FU": {
+  "module": "src/scene/terrain3d.js",
+  "nom": "TAILLE_SOL",
+  "role": "Côté du sol du terrain école : 12 000 m"
+ },
+ "Gp": {
+  "module": "src/scene/terrain3d.js",
+  "nom": "creerTerrain",
+  "role": "Terrain 3D : {groupe, construire(reglages, terrain, zone), alleger(), lointain, collines}"
+ },
+ "Ep": {
+  "module": "src/scene/ciel.js",
+  "nom": "creerCiel",
+  "role": "Sphère de ciel en shader : {maillage, uniformes: {n, s, t}}"
+ },
+ "ext.M3D": {
+  "module": "src/scene/autresAvions.js",
+  "nom": "(local) cache",
+  "role": "Cache des maquettes C-130 et C-160"
+ },
+ "ext.construire": {
+  "module": "src/scene/autresAvions.js",
+  "nom": "construireMaquette",
+  "role": "Construit la maquette 'c130' ou 'c160' (JSON importé en ?raw, analysé à la première demande) : {proto, env}"
+ },
+ "ext.maquette": {
+  "module": "src/scene/autresAvions.js",
+  "nom": "appliquerMaquettes",
+  "role": "Affiche pour chaque avion de la scène l'A400M ou la maquette demandée ; recale les feux de navigation"
+ },
+ "ext.tPrev / ext.tourne": {
+  "module": "src/scene/autresAvions.js",
+  "nom": "tournerHelices",
+  "role": "Fait tourner les hélices des maquettes visibles (21 rad/s), appelé à chaque image"
+ },
+ "vy": {
+  "module": "src/scene/scene.js",
+  "nom": "creerScene",
+  "role": "Crée la scène 3D (rendu, caméra, lumières, ciel, terrain, avions, instances, repères) ; null si WebGL indisponible"
+ },
+ "Xy": {
+  "module": "src/scene/cameras.js",
+  "nom": "MODES_CAMERA",
+  "role": "Boutons de caméra : auto, avion, porte, para, zone, yeux, sol"
+ },
+ "#cam innerHTML / #cam.onclick": {
+  "module": "src/scene/cameras.js",
+  "nom": "construireBoutonsCamera",
+  "role": "Crée les boutons #cam et #sui et leur gestionnaire"
+ },
+ "Jt/MB/re/SE/qt (déclaration)": {
+  "module": "src/etat.js",
+  "nom": "etat.camAuto, camMode, camTransition, camDepart, paraSuivi",
+  "role": "Voir etat.js"
+ },
+ "lU": {
+  "module": "src/scene/cameras.js",
+  "nom": "majBoutonsCamera",
+  "role": "aria-pressed des boutons de caméra et visibilité de « Para suivant »"
+ },
+ "Dt": {
+  "module": "src/scene/cameras.js",
+  "nom": "vec",
+  "role": "new THREE.Vector3(x, y, z)"
+ },
+ "_y": {
+  "module": "src/scene/cameras.js",
+  "nom": "(local) tmpRegard",
+  "role": "Vecteur de travail"
+ },
+ "$y": {
+  "module": "src/scene/cameras.js",
+  "nom": "(local) tmpVisee",
+  "role": "Vecteur de travail"
+ },
+ "Mt": {
+  "module": "src/scene/cameras.js",
+  "nom": "(local) cible",
+  "role": "Vecteur de travail de cibleCamera"
+ },
+ "yp": {
+  "module": "src/scene/cameras.js",
+  "nom": "cibleCamera",
+  "role": "Point visé par un mode de caméra"
+ },
+ "Mp": {
+  "module": "src/scene/cameras.js",
+  "nom": "decalageCamera",
+  "role": "Décalage caméra / cible d'un mode (plus grand en portrait)"
+ },
+ "Oe": {
+  "module": "src/scene/cameras.js",
+  "nom": "choisirCamera",
+  "role": "Change de mode de caméra, avec ou sans transition"
+ },
+ "AM": {
+  "module": "src/scene/cameras.js",
+  "nom": "cameraAutomatique",
+  "role": "Mode choisi par la caméra automatique selon etat.t"
+ },
+ "vy (pointerdown/move yeux, oc start)": {
+  "module": "src/scene/cameras.js",
+  "nom": "brancherCameras",
+  "role": "Glisser pour regarder (yeux du para) ; reprise en main de la caméra -> camAuto faux"
+ },
+ "Ec": {
+  "module": "src/scene/animation.js",
+  "nom": "avionCourant",
+  "role": "Indice de l'avion en cours de largage"
+ },
+ "Ba": {
+  "module": "src/scene/animation.js",
+  "nom": "positionAvion",
+  "role": "Abscisse de l'avion k à l'instant etat.t"
+ },
+ "wU": {
+  "module": "src/scene/animation.js",
+  "nom": "positionTrajectoire",
+  "role": "Position interpolée d'un saut sur sa trajectoire enregistrée"
+ },
+ "wp": {
+  "module": "src/scene/animation.js",
+  "nom": "placeAuRegroupement",
+  "role": "Place d'un para autour de son regroupement (spirale)"
+ },
+ "nc": {
+  "module": "src/scene/animation.js",
+  "nom": "positionPara",
+  "role": "Position d'un para à etat.t (avion, air, sol, marche)"
+ },
+ "kM": {
+  "module": "src/scene/animation.js",
+  "nom": "(supprimé)",
+  "role": "Float32Array inutilisé"
+ },
+ "ko": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) matrice",
+  "role": "Matrix4 de travail"
+ },
+ "bt": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) quaternion",
+  "role": "Quaternion de travail"
+ },
+ "Qp": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) quaternionVrille",
+  "role": "Quaternion de travail"
+ },
+ "mo": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) HAUT",
+  "role": "Vecteur (0, 1, 0)"
+ },
+ "xB": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) position",
+  "role": "Vecteur de travail"
+ },
+ "Up": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) positionAvant",
+  "role": "Vecteur de travail"
+ },
+ "ge": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) echelle",
+  "role": "Vecteur de travail"
+ },
+ "vt": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) direction",
+  "role": "Vecteur de travail (aussi utilisé par la rose)"
+ },
+ "sp": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) euler",
+  "role": "Euler de travail"
+ },
+ "yi": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) ventSol",
+  "role": "Vent à 1,5 m pour fumigène et drapeau"
+ },
+ "ic": {
+  "module": "src/scene/animation.js",
+  "nom": "(local) ventPara",
+  "role": "Vent à hauteur du para"
+ },
+ "Qc": {
+  "module": "src/scene/animation.js",
+  "nom": "animer",
+  "role": "Met à jour avions, paras, voiles, fumigènes, caméra, ombres, rendu, rose et HUD pour un pas dt"
+ },
+ "BM": {
+  "module": "src/scene/rose.js",
+  "nom": "dessinerRose",
+  "role": "Rose des vents #ros orientée selon la caméra"
+ },
+ "ext.pp": {
+  "module": "src/ui/outils.js",
+  "nom": "$('#pp')",
+  "role": "Conteneur de la planification"
+ },
+ "ext.g": {
+  "module": "src/ui/outils.js",
+  "nom": "$('#g')",
+  "role": "Conteneur des réglages"
+ },
+ "ext.P": {
+  "module": "src/etat.js",
+  "nom": "etat.plan",
+  "role": "Données du plan"
+ },
+ "ext.MAXA": {
+  "module": "src/donnees/aeronefs.js",
+  "nom": "MAX_AVIONS",
+  "role": "8 avions au plus"
+ },
+ "ext.CAP": {
+  "module": "src/donnees/aeronefs.js",
+  "nom": "CAPACITE_A400M",
+  "role": "116 paras par A400M"
+ },
+ "ext.parkEl": {
+  "module": "src/plan/onglets/reglagesIntegres.js",
+  "nom": "integrerReglages",
+  "role": "Crée #park dans #v (fait dans integrerReglages)"
+ },
+ "ext.DET": {
+  "module": "src/plan/onglets/reglagesIntegres.js",
+  "nom": "PANNEAUX_PAR_ONGLET",
+  "role": "Panneaux de réglages ouverts par onglet : zone [0], meteo [2], largage [1, 3, 4], sol [5]"
+ },
+ "ext.X.tab": {
+  "module": "src/plan/onglets/reglagesIntegres.js",
+  "nom": "apresRenduOnglet",
+  "role": "Crochet appelé par rendre() après chaque rendu d'onglet (voir contrat, ordre fixé)"
+ },
+ "ext pp.appendChild(g)": {
+  "module": "src/plan/onglets/reglagesIntegres.js",
+  "nom": "integrerReglages",
+  "role": "Déplace #g dans #pp et crée #park"
+ },
+ "ext.ROLES": {
+  "module": "src/donnees/modeles.js",
+  "nom": "ROLES",
+  "role": "Libellés des rôles : chef, radio, sante, appui, para"
+ },
+ "ext.ARMES": {
+  "module": "src/donnees/modeles.js",
+  "nom": "ARMES",
+  "role": "Armes des modèles"
+ },
+ "ext.PREF": {
+  "module": "src/donnees/modeles.js",
+  "nom": "PREFIXES",
+  "role": "Préfixe des codes d'unité par arme"
+ },
+ "ext.p_": {
+  "module": "src/donnees/modeles.js",
+  "nom": "poste",
+  "role": "Fabrique d'un poste {g, f, r, b, s}"
+ },
+ "ext.DEFMOD": {
+  "module": "src/donnees/modeles.js",
+  "nom": "modelesOrigine",
+  "role": "Bibliothèque d'origine (19 modèles génériques)"
+ },
+ "ext.LIB / ext.LDEL": {
+  "module": "src/donnees/modeles.js",
+  "nom": "bibliotheque",
+  "role": "bibliotheque() : modèles chargés (fusion avec l'origine, supprimés exclus) ; modèles supprimés"
+ },
+ "ext.libSave": {
+  "module": "src/donnees/modeles.js",
+  "nom": "sauverBibliotheque",
+  "role": "Enregistre la bibliothèque"
+ },
+ "ext.modele": {
+  "module": "src/donnees/modeles.js",
+  "nom": "modele",
+  "role": "Modèle par identifiant"
+ },
+ "ext.resume": {
+  "module": "src/donnees/modeles.js",
+  "nom": "resumeRoles",
+  "role": "« 3 chefs · 2 radios · … »"
+ },
+ "ext.SIT": {
+  "module": "src/donnees/modeles.js",
+  "nom": "SITUATIONS_TYPES",
+  "role": "Situations types : c120, c139, enu"
+ },
+ "(nouveau) supprimerModele / retablirModeles / ajouterModele / dupliquerModele": {
+  "module": "src/donnees/modeles.js",
+  "nom": "supprimerModele, retablirModeles, ajouterModele, dupliquerModele",
+  "role": "Opérations de la bibliothèque (mêmes effets que libClic d'origine)"
+ },
+ "ext.optModeles": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "(local) optionsModeles",
+  "role": "<optgroup> des modèles par arme"
+ },
+ "ext.unites": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "(local) unitesToutes",
+  "role": "unitesTriees(plan.Lall)"
+ },
+ "ext.nomU": {
+  "module": "src/plan/plan.js",
+  "nom": "nomUnite",
+  "role": "Idem eC.s"
+ },
+ "ext.typeU": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "modeleDeSection",
+  "role": "Modèle d'une section (plan.types, créé avec CDT/S1/S2/S3/APP par défaut)"
+ },
+ "ext.ouvert/msgEff/vueLib/modSel": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "(local) état de l'onglet",
+  "role": "Sections dépliées, message, vue bibliothèque, modèle sélectionné"
+ },
+ "ext.sync": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "synchroniserEffectif",
+  "role": "Après modification de Lall : actifs, L, ordre, nAv (capaciteType), main, abs, colis puis majPlan"
+ },
+ "ext.ajouterSection": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "ajouterSection",
+  "role": "Ajoute une section depuis un modèle"
+ },
+ "ext.retirerSection": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "retirerSection",
+  "role": "Supprime une section (confirmation)"
+ },
+ "ext.retirerPara": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "retirerPara",
+  "role": "Retire un para"
+ },
+ "ext.ajouterPara": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "ajouterPara",
+  "role": "Ajoute un para à une section"
+ },
+ "ext.PAL": {
+  "module": "src/donnees/unites.js",
+  "nom": "COULEURS_UNITES",
+  "role": "Même palette que uc"
+ },
+ "ext.coulU": {
+  "module": "src/plan/plan.js",
+  "nom": "couleurSection",
+  "role": "Couleur d'une section pour Effectifs et cabines (#6b7778 si non engagée) — différente de couleurUnite (#ccc)"
+ },
+ "ext.renderLib": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "(local) renduBibliotheque",
+  "role": "HTML de la bibliothèque de modèles"
+ },
+ "ext.renderEff": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "rafraichirEffectifs",
+  "role": "Redessine #effx (partie unités de l'ancien renderEff)"
+ },
+ "ext.composer": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "composerSituation",
+  "role": "Remplace l'effectif par une situation type (confirmation)"
+ },
+ "ext.libClic": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "(local) clicBibliotheque",
+  "role": "Boutons de la bibliothèque et des situations (data-avt déplacé dans Aéronefs)"
+ },
+ "ext.libChange": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "(local) changementBibliotheque",
+  "role": "Champs de la bibliothèque"
+ },
+ "ext.chg (data-ren)": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "(local) renommerSection",
+  "role": "Renomme une section (plan.noms, etat.nomsUnites)"
+ },
+ "ext pp keydown Enter": {
+  "module": "src/plan/onglets/effectifs.js",
+  "nom": "touche",
+  "role": "Entrée dans « Fonction du para » -> Ajouter le para"
+ },
+ "ext.LV": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "(local) NIVEAUX_PRESSION",
+  "role": "1000 à 850 hPa"
+ },
+ "ext.mmsg": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "(local) messageMeteo",
+  "role": "Message de l'onglet Météo"
+ },
+ "ext.uv": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "(local) composantes",
+  "role": "Direction, force -> [u, v]"
+ },
+ "ext.dv": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "(local) directionForce",
+  "role": "[u, v] -> [direction, force]"
+ },
+ "ext.interp": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "(local) interpolerProfil",
+  "role": "Vent interpolé à une hauteur"
+ },
+ "ext.recuperer": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "recupererPrevision",
+  "role": "Interroge Open-Meteo pour la zone et l'heure H"
+ },
+ "ext.valeurs": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "(local) valeursReglages",
+  "role": "Réglages de vent déduits de la prévision (arrondis, couche détectée à 3 m/s)"
+ },
+ "ext.appliquer": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "appliquerPrevision",
+  "role": "Applique la prévision par changerReglage"
+ },
+ "ext.LAB": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "(local) LIBELLES",
+  "role": "Libellés des corrections manuelles"
+ },
+ "ext.renderMeteo": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "rafraichirMeteo",
+  "role": "Redessine #mto"
+ },
+ "ext g input/click (meteo)": {
+  "module": "src/plan/onglets/meteo.js",
+  "nom": "brancherMeteo",
+  "role": "Redessine la météo quand les réglages de vent changent (data-gt = meteo)"
+ },
+ "ext.rg": {
+  "module": "src/donnees/aeronefs.js",
+  "nom": "plage",
+  "role": "Entiers de a à b"
+ },
+ "ext.ETAP": {
+  "module": "src/donnees/aeronefs.js",
+  "nom": "(local) SOURCE_ETAP",
+  "role": "Mention des plans ETAP 2024"
+ },
+ "ext.AVT": {
+  "module": "src/donnees/aeronefs.js",
+  "nom": "AERONEFS",
+  "role": "Types d'avions : A400M, C130J30, KC130J, C130H, C130H30, C160 (vit, inter, m3d, soaCable, soaPorte, src, lay, lot, x)"
+ },
+ "ext.C130": {
+  "module": "src/donnees/aeronefs.js",
+  "nom": "estC130",
+  "role": "Vrai si le type a une configuration équipés/non équipés"
+ },
+ "ext.CAD": {
+  "module": "src/donnees/aeronefs.js",
+  "nom": "CADENCES",
+  "role": "Cadences ETAP [intervalle, libellé]"
+ },
+ "ext.CFG0": {
+  "module": "src/donnees/aeronefs.js",
+  "nom": "cabineA400MOrigine",
+  "role": "Configuration de cabine A400M d'origine (4 câbles 28/30/30/28)"
+ },
+ "ext.typeAv": {
+  "module": "src/plan/cabines.js",
+  "nom": "typeColonne",
+  "role": "Appareil de la colonne (plan.typeAv valide ou 'A400M')"
+ },
+ "ext.typeK": {
+  "module": "src/plan/cabines.js",
+  "nom": "typeAvion",
+  "role": "Appareil de l'avion k"
+ },
+ "ext.modeK": {
+  "module": "src/plan/cabines.js",
+  "nom": "modeAvion",
+  "role": "Configuration 'eq' ou 'neq' de l'avion k"
+ },
+ "ext.X.capType": {
+  "module": "src/plan/cabines.js",
+  "nom": "capaciteType",
+  "role": "Capacité utilisée pour le nombre d'avions minimal"
+ },
+ "ext.X.cap": {
+  "module": "src/plan/cabines.js",
+  "nom": "capaciteMax",
+  "role": "Plus grand nombre de places d'un avion de la colonne"
+ },
+ "ext.changerAvion": {
+  "module": "src/plan/onglets/aeronefs.js",
+  "nom": "changerAppareil",
+  "role": "Change l'appareil de toute la colonne (vitesse et cadence par changerReglage)"
+ },
+ "ext.changerAvionK": {
+  "module": "src/plan/onglets/aeronefs.js",
+  "nom": "changerAppareilAvion",
+  "role": "Change l'appareil ou la configuration de l'avion k"
+ },
+ "ext.CFG0/cfg": {
+  "module": "src/plan/cabines.js",
+  "nom": "configA400M",
+  "role": "Configuration de cabine A400M du plan (migration v2 incluse)"
+ },
+ "ext.configType": {
+  "module": "src/plan/cabines.js",
+  "nom": "configurerA400M",
+  "role": "Parachutage complet (116) ou sans rangées centrales (56)"
+ },
+ "ext.offK": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) siegesInactifs",
+  "role": "Ensemble des sièges désactivés de l'avion k"
+ },
+ "ext.portes": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) nombrePortes",
+  "role": "1 ou 2 selon reglages.portes"
+ },
+ "ext.lay": {
+  "module": "src/plan/cabines.js",
+  "nom": "disposition",
+  "role": "Disposition des câbles et sièges de l'avion k"
+ },
+ "ext.seqs": {
+  "module": "src/plan/cabines.js",
+  "nom": "sequences",
+  "role": "Ordre des sièges actifs par porte"
+ },
+ "ext.carte": {
+  "module": "src/plan/cabines.js",
+  "nom": "carteSieges",
+  "role": "Correspondance siège <-> indice dans plan.av[k] : {S, m, r, Pn}"
+ },
+ "ext.places": {
+  "module": "src/plan/cabines.js",
+  "nom": "places",
+  "role": "Nombre de sièges actifs de l'avion k"
+ },
+ "ext.bati": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) entrelacer",
+  "role": "Reconstruit l'ordre d'un avion à partir des files par porte"
+ },
+ "ext.tasser": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) tasser",
+  "role": "Place les paras de l'avion k dans ses sièges, renvoie le surplus"
+ },
+ "ext.X.apresAuto": {
+  "module": "src/plan/cabines.js",
+  "nom": "placerDansSieges",
+  "role": "Après une répartition automatique : tasse tous les avions, reporte le surplus"
+ },
+ "ext.occ / ext.poser": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) occupant / poser",
+  "role": "Lecture et écriture d'une place"
+ },
+ "ext.cabMode/sel/cabMsg": {
+  "module": "src/plan/cabines.js",
+  "nom": "etatCabines",
+  "role": "Objet {mode: 'move'|'seat', sel, message} partagé avec aeronefs.js"
+ },
+ "ext.nonAssis": {
+  "module": "src/plan/cabines.js",
+  "nom": "sansSiege",
+  "role": "Paras placés hors des sièges"
+ },
+ "ext.echanger": {
+  "module": "src/plan/cabines.js",
+  "nom": "echangerPlaces",
+  "role": "Échange deux places puis recalculerPlan"
+ },
+ "ext.basculer": {
+  "module": "src/plan/cabines.js",
+  "nom": "basculerSiege",
+  "role": "Active ou désactive un siège ou un câble (refus si plus de place)"
+ },
+ "ext.cfgChange": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) apresConfig",
+  "role": "placerDansSieges puis recalculerPlan"
+ },
+ "ext.PERS": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) parasParId",
+  "role": "Map id -> para de plan.L"
+ },
+ "ext.exporter / X.csv": {
+  "module": "src/plan/cabines.js",
+  "nom": "exporterPlanChargement",
+  "role": "plan_de_chargement.csv (détail et récapitulatif chef largueur)"
+ },
+ "ext.SW…ESP": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) constantes du dessin",
+  "role": "Dimensions du dessin des cabines"
+ },
+ "ext.nRang / nRangs": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) rangs",
+  "role": "Nombre de rangs d'un avion, de la colonne"
+ },
+ "ext.svgAvion": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) svgAvion",
+  "role": "SVG d'un avion vu de dessus"
+ },
+ "ext.renderPark / X.renderPark": {
+  "module": "src/plan/cabines.js",
+  "nom": "dessinerParking",
+  "role": "Dessine les avions dans #park (bureau) ou #cabmap (mobile)"
+ },
+ "ext.soaParCable": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) soaParCable",
+  "role": "Paras par câble et par porte"
+ },
+ "ext.normes / X.normes": {
+  "module": "src/plan/cabines.js",
+  "nom": "normes",
+  "role": "Alertes de normes ETAP (SOA par câble et par porte, porte unique sous 300 m, largeur de ZMT)"
+ },
+ "ext.renderCab": {
+  "module": "src/plan/onglets/aeronefs.js",
+  "nom": "rafraichirAeronefs",
+  "role": "Redessine #aerx (appareils, cabines, câbles) puis le parking"
+ },
+ "ext.cabClic": {
+  "module": "src/plan/cabines.js",
+  "nom": "(local) clicCabine",
+  "role": "Touche d'un siège ou d'un câble dans le dessin"
+ },
+ "ext.drag / justDrag + listeners": {
+  "module": "src/plan/cabines.js",
+  "nom": "brancherCabines",
+  "role": "Glisser-déposer et clics sur .parkg (écouteurs document)"
+ },
+ "ext.cabBouton": {
+  "module": "src/plan/onglets/aeronefs.js",
+  "nom": "(dans onglet.clic)",
+  "role": "Boutons de l'onglet Aéronefs"
+ },
+ "ext.cabChange": {
+  "module": "src/plan/onglets/aeronefs.js",
+  "nom": "(dans onglet.changement)",
+  "role": "Champs de l'onglet Aéronefs"
+ },
+ "ext final init": {
+  "module": "src/main.js",
+  "nom": "(démarrage)",
+  "role": "noms, basculerPlan, changerPhase(false), rendre"
+ }
+}
