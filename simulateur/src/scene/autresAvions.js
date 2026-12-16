@@ -1,7 +1,7 @@
 // Maquettes 3D du C-130 et du C-160, chargées à la demande (étape « Jouer » du plan),
 // et rotation de leurs hélices.
 import * as THREE from "three";
-import { base64VersTampon } from "./outils.js";
+import { base64VersTampon, base64GzVersTampon } from "./outils.js";
 
 /** Imports dynamiques des maquettes (JSON en texte, 6 Mo et 5 Mo). */
 const IMPORTS = {
@@ -67,7 +67,7 @@ export function construireMaquette(id) {
   }
   const d = JSON.parse(textes[id]);
   delete textes[id];
-  const tampon = base64VersTampon(d.b64);
+  const tampon = d.gz ? base64GzVersTampon(d.b64) : base64VersTampon(d.b64);
   const groupe = new THREE.Group();
   const chargeur = new THREE.TextureLoader();
   const textures = {};

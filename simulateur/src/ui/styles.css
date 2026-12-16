@@ -63,7 +63,7 @@ header .sg button{padding:6px 12px;white-space:nowrap}
 .mp.avs{grid-template-columns:40px minmax(0,1fr) minmax(0,1fr) 50px}
 #effx .co .row{gap:6px}#effx td .bt{min-height:28px}
 #park{display:none;position:absolute;inset:0;z-index:4;overflow:auto;background:#3b4446;padding:8px}
-#v.park>#park{display:block}#v.park #cam,#v.park #hud,#v.park #ros,#v.park #msg{visibility:hidden}
+#v.park>#park{display:block}#app:not(.jeu) #v.park #cam,#app:not(.jeu) #v.park #hud,#app:not(.jeu) #v.park #ros,#app:not(.jeu) #v.park #msg{visibility:hidden}
 #app.jeu #park{display:none!important}
 @media(max-width:900px){#park{display:none!important}}@media(min-width:901px){#cabmap{display:none}}
 #cabmap{overflow-x:auto;background:#3b4446;border-radius:6px;margin:6px 0 10px}

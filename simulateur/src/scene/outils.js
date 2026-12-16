@@ -1,5 +1,6 @@
 // Petits outils de géométrie et de texture pour la scène 3D.
 import * as THREE from "three";
+import { gunzipSync } from "fflate";
 
 /**
  * Convertit une chaîne base64 en ArrayBuffer (Zy d'origine).
@@ -11,6 +12,16 @@ export function base64VersTampon(b64) {
   const octets = new Uint8Array(binaire.length);
   for (let i = 0; i < binaire.length; i++) octets[i] = binaire.charCodeAt(i);
   return octets.buffer;
+}
+
+/**
+ * Décode une chaîne base64 de données compressées en gzip (sans perte) en ArrayBuffer.
+ * @param {string} b64
+ * @returns {ArrayBuffer}
+ */
+export function base64GzVersTampon(b64) {
+  const brut = gunzipSync(new Uint8Array(base64VersTampon(b64)));
+  return brut.buffer.slice(brut.byteOffset, brut.byteOffset + brut.byteLength);
 }
 
 /**

@@ -1,7 +1,7 @@
 // Maquette 3D de l'A400M : géométrie compressée, textures photo, soute éclairée.
 import * as THREE from "three";
-import { base64VersTampon, textureCanvas } from "./outils.js";
-import geometrieB64 from "../donnees/a400m_geometrie.txt?raw";
+import { base64GzVersTampon, textureCanvas } from "./outils.js";
+import geometrieB64 from "../donnees/a400m_geometrie.gz.txt?raw";
 import texFinBottom from "../donnees/a400m_tex_fin_bottom.txt?raw";
 import texFinSide from "../donnees/a400m_tex_fin_side.txt?raw";
 import texFinTop from "../donnees/a400m_tex_fin_top.txt?raw";
@@ -226,7 +226,7 @@ function injecter(shader, debutSommet, finFragment) {
  *   materiauHelice: THREE.MeshStandardMaterial, disque: THREE.MeshBasicMaterial, feu: (vert: boolean) => void}}
  */
 export function creerA400M() {
-  const tampon = base64VersTampon(GEOMETRIE_A400M.b64);
+  const tampon = base64GzVersTampon(GEOMETRIE_A400M.b64);
 
   // Géométries décodées : positions Int16 quantifiées, normales Int8, uv Uint16 ou couleurs Uint8.
   const geometries = {};
